@@ -104,7 +104,7 @@ const aiChatMessages = document.getElementById('aiChatMessages');
 const aiTypingIndicator = document.getElementById('aiTypingIndicator');
 
 // API key disimpan di backend server untuk keamanan
-const API_PROXY_URL = 'http://localhost:3000/api/chat';
+const API_PROXY_URL = 'https://portofolioku-production.up.railway.app/api/chat';
 
 // ========== AI CHAT TOGGLE (button stays fixed, chat pops center) ==========
 const aiChatOverlay = document.getElementById('aiChatOverlay');
