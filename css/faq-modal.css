@@ -1,0 +1,116 @@
+/* ========== FAQ MODAL ========== */
+
+.faq-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.faq-modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.faq-modal-content {
+    background: linear-gradient(135deg, #1a1a1a 0%, #333333 100%);
+    border-radius: 30px;
+    padding: 3rem;
+    max-width: 600px;
+    width: 90%;
+    position: relative;
+    text-align: center;
+    border: 3px solid #ffffff;
+    box-shadow: 0 30px 80px rgba(255, 255, 255, 0.3);
+    transform: scale(0.9);
+    opacity: 0;
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.faq-modal.active .faq-modal-content {
+    transform: scale(1);
+    opacity: 1;
+}
+
+.faq-close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: transparent;
+    border: none;
+    font-size: 2.5rem;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.faq-close:hover {
+    background: #ffffff;
+    color: #000000;
+}
+
+.faq-modal-icon {
+    font-size: 5rem;
+    margin-bottom: 1.5rem;
+}
+
+.faq-modal-question {
+    font-size: 1.8rem;
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+    animation: slideDown 0.6s ease 0.2s both;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.faq-modal-answer {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 2rem;
+    border-radius: 15px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    animation: slideUp 0.6s ease 0.4s both;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.faq-modal-answer p {
+    color: #cccccc;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin: 0;
+}
+

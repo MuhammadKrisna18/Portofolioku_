@@ -1,0 +1,14 @@
+/* ========== FOCUS STYLES ========== */
+
+:focus-visible {
+    outline: 3px solid var(--white);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+

@@ -1,0 +1,45 @@
+/* ========== SKILLS SECTION ========== */
+
+.skills {
+    background: var(--gray-dark);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+}
+
+.skill-card {
+    background: var(--gray);
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    border: 2px solid transparent;
+    transition: all 0.4s ease;
+    cursor: pointer;
+    position: relative;
+    overflow: visible;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--white);
+    box-shadow: 0 15px 40px rgba(255, 255, 255, 0.15);
+    z-index: 10;
+}
+
+.skill-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.skill-card:hover .skill-icon {
+    transform: scale(1.1);
+}
+
+.skill-card h3 {
+    font-size: 1.2rem;
+}
+

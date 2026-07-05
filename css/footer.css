@@ -1,0 +1,13 @@
+/* ========== FOOTER ========== */
+
+.footer {
+    background: var(--gray-dark);
+    padding: 2rem 0;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer p {
+    color: var(--gray-lighter);
+}
+

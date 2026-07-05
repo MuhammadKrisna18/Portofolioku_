@@ -1,0 +1,127 @@
+/* ========== CODE LOGO ========== */
+
+.code-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 6rem;
+    font-family: 'Courier New', monospace;
+    font-weight: bold;
+    color: #ffffff;
+    letter-spacing: -10px;
+}
+
+.code-logo .bracket {
+    animation: bracketPulse 2s ease-in-out infinite;
+}
+
+.code-logo .open {
+    animation-delay: 0s;
+}
+
+.code-logo .slash {
+    animation: slashGlow 2s ease-in-out infinite;
+    color: #ffffff;
+    margin: 0 -5px;
+}
+
+.code-logo .close {
+    animation-delay: 0.5s;
+}
+
+@keyframes bracketPulse {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.6;
+        transform: scale(1.1);
+    }
+}
+
+@keyframes slashGlow {
+    0%, 100% {
+        opacity: 1;
+        text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    }
+    50% {
+        opacity: 0.8;
+        text-shadow: 0 0 20px rgba(255, 255, 255, 0.8),
+                     0 0 30px rgba(255, 255, 255, 0.6);
+    }
+}
+
+.splash-name {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    animation: textFadeIn 1s ease 0.3s both;
+}
+
+.splash-subtitle {
+    font-size: 1.2rem;
+    color: #999999;
+    margin-bottom: 3rem;
+    animation: textFadeIn 1s ease 0.5s both;
+}
+
+@keyframes textFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.splash-loading {
+    animation: loadingFadeIn 1s ease 0.7s both;
+}
+
+@keyframes loadingFadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.loading-text {
+    font-size: 1rem;
+    color: #cccccc;
+    margin-bottom: 1rem;
+    font-family: 'Courier New', monospace;
+}
+
+.progress-bar {
+    width: 300px;
+    height: 8px;
+    background: #333333;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 0 auto;
+    position: relative;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #ffffff 0%, #999999 100%);
+    width: 0%;
+    transition: width 0.1s linear;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.main-content {
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.main-content.visible {
+    opacity: 1;
+}
+

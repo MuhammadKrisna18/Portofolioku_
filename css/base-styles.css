@@ -1,0 +1,29 @@
+/* ========== BASE STYLES ========== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #000000;
+    --white: #ffffff;
+    --gray-dark: #1a1a1a;
+    --gray: #333333;
+    --gray-light: #8a8a8a; /* improved from #666 for WCAG AA contrast on dark bg */
+    --gray-lighter: #b3b3b3; /* improved from #999 for WCAG AA contrast on dark bg */
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--black);
+    color: var(--white);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+

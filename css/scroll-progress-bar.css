@@ -1,0 +1,14 @@
+/* ========== SCROLL PROGRESS BAR ========== */
+
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #ffffff 0%, #999999 50%, #ffffff 100%);
+    width: 0%;
+    z-index: 9998;
+    transition: width 0.1s ease;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
