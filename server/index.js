@@ -9,21 +9,8 @@ const PORT = process.env.PORT || 3000;
 // Untuk development, izinkan semua localhost origins
 // Ganti ke domain spesifik saat production
 app.use(cors({
-    origin: function(origin, callback) {
-        // Izinkan request tanpa origin (seperti dari file:// atau curl)
-        if (!origin) return callback(null, true);
-        
-        // Izinkan semua localhost/127.0.0.1 origins saat development
-        if (origin.match(/^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/)) {
-            return callback(null, true);
-        }
-        
-        // Tambahkan domain production kamu di sini nanti
-        // if (origin === 'https://yourdomain.com') return callback(null, true);
-        
-        callback(new Error('Not allowed by CORS'));
-    },
-    methods: ['POST']
+    origin: '*', // Izinkan semua domain (Netlify, localhost, dll)
+    methods: ['POST', 'OPTIONS']
 }));
 
 app.use(express.json());
