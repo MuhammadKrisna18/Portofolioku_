@@ -17,20 +17,20 @@
     box-shadow: 0 5px 20px rgba(255, 255, 255, 0.3);
     opacity: 0;
     visibility: hidden;
-    transform: translateY(100px);
-    transition: all 0.3s ease;
+    
+    
     z-index: 1000;
 }
 
 .back-to-top.show {
     opacity: 1;
     visibility: visible;
-    transform: translateY(0);
+    
 }
 
 .back-to-top:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.5);
+    
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.5);
     background: #000000;
     color: #ffffff;
 }

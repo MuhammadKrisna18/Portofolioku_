@@ -3,7 +3,7 @@
 .info-item a {
     color: var(--gray-lighter);
     text-decoration: none;
-    transition: color 0.3s ease;
+    
 }
 
 .info-item a:hover,

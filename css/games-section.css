@@ -26,7 +26,7 @@
     text-align: center;
     position: relative;
     border: 2px solid rgba(255, 255, 255, 0.1);
-    transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    
     overflow: hidden;
 }
 
@@ -39,7 +39,7 @@
     height: 200%;
     background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.1), transparent);
     transform: rotate(45deg);
-    transition: all 0.5s ease;
+    
 }
 
 .game-card:hover::before {
@@ -47,9 +47,9 @@
 }
 
 .game-card:hover {
-    transform: translateY(-8px);
+    
     border-color: #ffffff;
-    box-shadow: 0 15px 40px rgba(255, 255, 255, 0.2);
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.2);
 }
 
 .game-icon {
@@ -93,13 +93,13 @@
     text-decoration: none;
     border-radius: 50px;
     font-weight: 600;
-    transition: all 0.4s ease;
+    
 }
 
 .game-link:hover {
     background: #000000;
     color: #ffffff;
-    transform: translateY(-3px);
+    
     box-shadow: 0 8px 20px rgba(255, 255, 255, 0.2);
 }
 

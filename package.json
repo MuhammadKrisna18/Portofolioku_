@@ -1,0 +1,26 @@
+{
+  "name": "webportofolio",
+  "version": "1.0.0",
+  "description": "A modern, responsive, and highly interactive personal portfolio website showcasing my skills, projects, and background as an Informatics Engineering student at Institut Teknologi Sepuluh Nopember (ITS).",
+  "main": "script.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MuhammadKrisna18/Portofolioku_.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MuhammadKrisna18/Portofolioku_/issues"
+  },
+  "homepage": "https://github.com/MuhammadKrisna18/Portofolioku_#readme",
+  "devDependencies": {
+    "vite": "^8.2.1"
+  }
+}

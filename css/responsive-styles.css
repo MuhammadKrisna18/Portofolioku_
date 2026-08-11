@@ -37,7 +37,7 @@
         background: rgba(0, 0, 0, 0.98);
         width: 100%;
         text-align: center;
-        transition: left 0.3s ease;
+        
         padding: 2rem 0;
         border-top: 1px solid rgba(255, 255, 255, 0.1);
     }
