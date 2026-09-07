@@ -14,20 +14,18 @@
 .form-group textarea {
     width: 100%;
     padding: 1rem;
-    background: var(--gray-dark);
-    border: 2px solid var(--gray-light);
+    background: var(--bg-primary);
+    border: 2px solid var(--border-color);
     border-radius: 10px;
-    color: var(--white);
+    color: var(--text-primary);
     font-size: 1rem;
-    
 }
 
 .form-group input:focus,
 .form-group textarea:focus {
     outline: none;
-    border-color: var(--white);
-    
-    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.1);
+    border-color: var(--primary-blue);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.1);
 }
 
 .form-group textarea {
@@ -42,6 +40,5 @@
 }
 
 .contact-form button:hover {
-    
+    background-color: var(--primary-blue-hover);
 }
-

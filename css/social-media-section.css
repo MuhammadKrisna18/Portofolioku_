@@ -1,7 +1,7 @@
 /* ========== SOCIAL MEDIA SECTION ========== */
 
 .social-media {
-    background: var(--gray-dark);
+    background: var(--bg-secondary);
     padding: 1.5rem;
     border-radius: 10px;
 }
@@ -24,18 +24,21 @@
     width: 60px;
     height: 60px;
     border-radius: 50%;
-    background: var(--white);
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
     
     position: relative;
     overflow: hidden;
 }
 
-.social-link img {
+.social-link img,
+.social-link svg {
     width: 30px;
     height: 30px;
     z-index: 2;
     position: relative;
-    
+    color: #ffffff;
 }
 
 .social-link::before {
@@ -67,6 +70,10 @@
     
 }
 
+.social-link:hover svg {
+    color: #ffffff;
+}
+
 .social-link:hover img {
     filter: brightness(0) invert(1);
     
@@ -74,6 +81,5 @@
 
 .social-link:hover {
     
-    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.3);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
-

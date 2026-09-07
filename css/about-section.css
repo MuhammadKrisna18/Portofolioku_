@@ -1,7 +1,7 @@
 /* ========== ABOUT SECTION ========== */
 
 .about {
-    background: var(--gray-dark);
+    background: var(--bg-secondary);
 }
 
 .about-content {
@@ -10,7 +10,7 @@
     text-align: center;
     font-size: 1.1rem;
     line-height: 1.8;
-    color: var(--gray-lighter);
+    color: var(--text-secondary);
 }
 
 .subsection-title {
@@ -32,7 +32,7 @@
     transform: translateX(-50%);
     width: 2px;
     height: 100%;
-    background: var(--gray-light);
+    background: var(--border-color);
 }
 
 .timeline-item {
@@ -48,7 +48,7 @@
 .timeline-dot {
     width: 20px;
     height: 20px;
-    background: var(--white);
+    background: var(--primary-blue);
     border-radius: 50%;
     position: absolute;
     left: 50%;
@@ -65,7 +65,7 @@
 .timeline-content {
     flex: 1;
     padding: 1.5rem;
-    background: var(--gray);
+    background: var(--bg-primary);
     border-radius: 10px;
     margin: 0 2rem;
     
@@ -73,7 +73,7 @@
 
 .timeline-content:hover {
     
-    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.1);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
 
 .timeline-content h4 {
@@ -82,7 +82,7 @@
 }
 
 .timeline-period {
-    color: var(--gray-lighter);
+    color: var(--text-secondary);
     font-size: 0.9rem;
     margin-bottom: 0.5rem;
 }
@@ -105,7 +105,7 @@
     flex-shrink: 0;
     border-radius: 8px;
     overflow: hidden;
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--border-color);
 }
 
 .timeline-image img {

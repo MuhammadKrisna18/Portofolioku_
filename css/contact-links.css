@@ -1,5 +1,6 @@
 /* ========== CONTACT LINKS ========== */
 
+
 .info-item a {
     color: var(--gray-lighter);
     text-decoration: none;
@@ -8,7 +9,6 @@
 
 .info-item a:hover,
 .info-item a:focus {
-    color: var(--white);
+    color: var(--primary-blue);
     text-decoration: underline;
 }
-

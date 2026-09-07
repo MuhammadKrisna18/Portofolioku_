@@ -7,12 +7,21 @@
 }
 
 :root {
-    --black: #000000;
-    --white: #ffffff;
-    --gray-dark: #1a1a1a;
-    --gray: #333333;
-    --gray-light: #8a8a8a; /* improved from #666 for WCAG AA contrast on dark bg */
-    --gray-lighter: #b3b3b3; /* improved from #999 for WCAG AA contrast on dark bg */
+    /* Backgrounds */
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8fafc;
+    
+    /* Text Colors */
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    
+    /* Brand/Accent Colors */
+    --primary-blue: #2563eb;
+    --primary-blue-hover: #1d4ed8;
+    --light-blue: #eff6ff;
+    
+    /* Borders/Dividers */
+    --border-color: #e2e8f0;
 }
 
 html {
@@ -21,8 +30,20 @@ html {
 
 body {
     font-family: 'Plus Jakarta Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: var(--black);
-    color: var(--white);
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
     line-height: 1.6;
     overflow-x: hidden;
+}
+
+/* ========== ANIMATIONS ========== */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.animate-on-scroll.is-visible {
+    opacity: 1;
+    transform: translateY(0);
 }

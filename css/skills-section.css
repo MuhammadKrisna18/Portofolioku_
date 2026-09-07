@@ -1,18 +1,43 @@
 /* ========== SKILLS SECTION ========== */
 
 .skills {
-    background: var(--gray-dark);
+    background: var(--bg-secondary);
+}
+
+.skills-container {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.category-title {
+    font-size: 1.5rem;
+    color: var(--primary-blue);
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-left: 1rem;
+}
+
+.category-title::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 80%;
+    background: var(--primary-blue);
+    border-radius: 4px;
 }
 
 .skills-grid {
     display: grid;
-    /* Ubah kolom agar lebih lebar karena teks sekarang ada di sebelah kanan */
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 2rem;
+    gap: 1.5rem;
 }
 
 .skill-card {
-    background: var(--gray);
+    background: var(--bg-primary);
     padding: 1.5rem;
     border-radius: 15px;
     border: 2px solid transparent;
@@ -24,8 +49,8 @@
 }
 
 .skill-card:hover {
-    border-color: var(--white);
-    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.15);
+    border-color: var(--primary-blue);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
 
 .skill-icon {
@@ -45,12 +70,12 @@
 .skill-info h3 {
     font-size: 1.2rem;
     margin: 0;
-    color: var(--white);
+    color: var(--text-primary);
 }
 
 .skill-desc {
     font-size: 0.95rem;
-    color: var(--gray-light);
+    color: var(--text-secondary);
     line-height: 1.5;
     margin: 0;
 }

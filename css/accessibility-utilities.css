@@ -17,8 +17,8 @@
     top: -100%;
     left: 50%;
     transform: translateX(-50%);
-    background: var(--white);
-    color: var(--black);
+    background: var(--bg-primary);
+    color: var(--text-primary);
     padding: 0.8rem 1.5rem;
     border-radius: 0 0 8px 8px;
     z-index: 99999;

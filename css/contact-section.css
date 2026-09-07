@@ -12,19 +12,31 @@
     gap: 2rem;
 }
 
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
 .info-item {
     display: flex;
     gap: 1rem;
     align-items: center;
     padding: 1.5rem;
-    background: var(--gray-dark);
+    background: var(--bg-secondary);
     border-radius: 10px;
     
 }
 
 .info-item:hover {
     
-    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.1);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
 
 .info-icon {
@@ -36,6 +48,5 @@
 }
 
 .info-item p {
-    color: var(--gray-lighter);
+    color: var(--text-secondary);
 }
-

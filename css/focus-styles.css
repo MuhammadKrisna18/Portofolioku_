@@ -1,7 +1,7 @@
 /* ========== FOCUS STYLES ========== */
 
 :focus-visible {
-    outline: 3px solid var(--white);
+    outline: 3px solid var(--primary-blue);
     outline-offset: 3px;
     border-radius: 4px;
 }

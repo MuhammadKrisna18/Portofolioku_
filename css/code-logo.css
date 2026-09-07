@@ -7,7 +7,7 @@
     font-size: 6rem;
     font-family: 'Courier New', monospace;
     font-weight: bold;
-    color: #ffffff;
+    color: var(--primary-blue);
     letter-spacing: -10px;
 }
 
@@ -21,7 +21,7 @@
 
 .code-logo .slash {
     animation: slashGlow 2s ease-in-out infinite;
-    color: #ffffff;
+    color: var(--primary-blue);
     margin: 0 -5px;
 }
 
@@ -43,12 +43,12 @@
 @keyframes slashGlow {
     0%, 100% {
         opacity: 1;
-        text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        text-shadow: 0 0 10px rgba(37, 99, 235, 0.5);
     }
     50% {
         opacity: 0.8;
-        text-shadow: 0 0 20px rgba(255, 255, 255, 0.8),
-                     0 0 30px rgba(255, 255, 255, 0.6);
+        text-shadow: 0 0 20px rgba(37, 99, 235, 0.8),
+                     0 0 30px rgba(37, 99, 235, 0.6);
     }
 }
 
@@ -61,7 +61,7 @@
 
 .splash-subtitle {
     font-size: 1.2rem;
-    color: #999999;
+    color: var(--text-secondary);
     margin-bottom: 3rem;
     animation: textFadeIn 1s ease 0.5s both;
 }
@@ -92,7 +92,7 @@
 
 .loading-text {
     font-size: 1rem;
-    color: #cccccc;
+    color: var(--text-secondary);
     margin-bottom: 1rem;
     font-family: 'Courier New', monospace;
 }
@@ -100,7 +100,7 @@
 .progress-bar {
     width: 300px;
     height: 8px;
-    background: #333333;
+    background: var(--border-color);
     border-radius: 10px;
     overflow: hidden;
     margin: 0 auto;
@@ -109,11 +109,11 @@
 
 .progress-fill {
     height: 100%;
-    background: linear-gradient(90deg, #ffffff 0%, #999999 100%);
+    background: linear-gradient(90deg, var(--primary-blue) 0%, var(--primary-blue-hover) 100%);
     width: 0%;
     transition: width 0.1s linear;
     border-radius: 10px;
-    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    box-shadow: 0 0 10px rgba(37, 99, 235, 0.5);
 }
 
 .main-content {
