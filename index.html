@@ -137,7 +137,6 @@
                         <p>I am a passionate developer currently studying at Institut Teknologi Sepuluh Nopember (ITS). I enjoy exploring various technologies, from building efficient backend services to developing modern web applications.</p>
                         <div class="hero-buttons">
                             <a href="#projects" class="btn btn-primary">View My Work</a>
-                            <a href="#" class="btn btn-secondary" onclick="alert('Resume is being updated. Check back soon!')">Download Resume</a>
                         </div>
                     </div>
                     <div class="hero-image">
@@ -320,33 +319,36 @@
                         <div class="project-header">
                             <span class="project-type">Fullstack Application</span>
                             <span class="project-status">Private Repository</span>
-                            <h3>K-Social</h3>
+                            <h3>K-Social 1.2</h3>
                         </div>
                         
                         <div class="tech-stack">
-                            <span class="tech-badge">FastAPI</span>
-                            <span class="tech-badge">Next.js</span>
-                            <span class="tech-badge">React</span>
-                            <span class="tech-badge">WebSockets</span>
-                            <span class="tech-badge">SQLite</span>
+                            <span class="tech-badge">SvelteKit</span>
+                            <span class="tech-badge">Svelte 5</span>
+                            <span class="tech-badge">TypeScript</span>
+                            <span class="tech-badge">PostgreSQL</span>
+                            <span class="tech-badge">Drizzle ORM</span>
+                            <span class="tech-badge">TailwindCSS 4</span>
                         </div>
 
                         <div class="project-highlights">
                             <div class="highlight-group">
-                                <h4>Architecture and Backend</h4>
+                                <h4>Architecture & Technology</h4>
                                 <ul>
-                                    <li>Backend API development with <strong>FastAPI</strong> implementing <strong>Clean Architecture</strong> (Domain, Application, Infrastructure, Presentation).</li>
-                                    <li>Real-time Chat system powered by <strong>WebSockets</strong> with read status and built-in privacy.</li>
-                                    <li>Full integration with <strong>SQLAlchemy (ORM)</strong> and SQLite database with auto-generated tables.</li>
+                                    <li>Fullstack social media application built with <strong>SvelteKit</strong>, <strong>Svelte 5</strong>, and <strong>TypeScript</strong>, styled with <strong>TailwindCSS 4</strong>.</li>
+                                    <li>Adopts <strong>Clean Architecture</strong> and <strong>Domain-Driven Design (DDD)</strong> principles with strict layer separation (Domain, Application, Infrastructure, Presentation).</li>
+                                    <li><strong>PostgreSQL</strong> database managed via <strong>Drizzle ORM</strong>, featuring <strong>JWT</strong> authentication and <strong>bcryptjs</strong> password hashing.</li>
+                                    <li>Advanced architectural implementation including 33 Use Cases with <em>Dependency Injection</em>, a custom DI Container, and a pub-sub Domain Event Dispatcher.</li>
                                 </ul>
                             </div>
                             
                             <div class="highlight-group">
-                                <h4>Frontend Features</h4>
+                                <h4>Key Features</h4>
                                 <ul>
-                                    <li>Reactive interface development with <strong>Next.js</strong> to manage authentication, profiles, and account states (public/private).</li>
-                                    <li>Interactive Feed module supporting text, images, and videos, along with 'Like' and 'Comment' interactions.</li>
-                                    <li>Implementation of ephemeral Stories with advanced visual indicators to track user views.</li>
+                                    <li>Multimedia posting system with a timeline feed, likes, nested comments (tree structure), and a bookmark feature.</li>
+                                    <li>Friendship/Follow system supporting both public and private modes, applying <em>Rich Domain Model</em> principles.</li>
+                                    <li>Real-time messaging powered by <strong>Server-Sent Events</strong> with strict privacy controls, alongside an <em>event-driven</em> notification system.</li>
+                                    <li>Comprehensive profile management (image upload/crop via CropperJS), fuzzy matching user search, and an Admin Dashboard with Role-Based Access Control.</li>
                                 </ul>
                             </div>
                         </div>
