@@ -1,6 +1,7 @@
 import { initDynamicYear, initSmoothScroll } from './js/utils.js';
 import { initSplashScreen, initScrollProgress, initBackToTop, initNavbar, initScrollAnimations } from './js/ui.js';
 import { initTooltips, initContactForm, initButtonRipple } from './js/components.js';
+import { initProjectModals } from './js/project-modal.js';
 
 // Utils
 initDynamicYear();
@@ -19,3 +20,4 @@ initScrollAnimations();
 initTooltips();
 initContactForm();
 initButtonRipple();
+initProjectModals();

@@ -272,47 +272,56 @@
                 <div class="projects-grid">
                     <article class="project-card animate-on-scroll">
                         <div class="project-header">
-                            <span class="project-type">Backend Architecture & API</span>
+                            <span class="project-type">Fullstack Application</span>
                             <span class="project-status">Private Repository</span>
-                            <h3>High Performance Academic Management System (SIAKAD)</h3>
+                            <h3>SIAKAD Pro</h3>
                         </div>
                         
                         <div class="tech-stack">
-                            <span class="tech-badge">Golang</span>
-                            <span class="tech-badge">Fiber</span>
-                            <span class="tech-badge">PostgreSQL</span>
-                            <span class="tech-badge">Redis</span>
+                            <span class="tech-badge">Go 1.26</span>
+                            <span class="tech-badge">Fiber v2</span>
                             <span class="tech-badge">SvelteKit</span>
+                            <span class="tech-badge">PostgreSQL</span>
+                            <span class="tech-badge">Redis 7</span>
+                            <span class="tech-badge">Docker</span>
                         </div>
 
                         <div class="project-highlights">
                             <div class="highlight-group">
-                                <h4>System and Architecture</h4>
+                                <h4>Architecture & Technology</h4>
                                 <ul>
-                                    <li>Scalable backend architecture design using Go and Fiber, optimized with Redis caching to reduce database load.</li>
-                                    <li>Implementation of multi-level Role-Based Access Control (RBAC) (Admin, Lecturer, Student) with strict data isolation.</li>
-                                    <li>Centralized error handling design to ensure standardized API communication with the frontend team.</li>
+                                    <li><strong>Modular Monolith</strong> backend built with <strong>Go 1.26</strong> and <strong>Fiber v2</strong>, applying strict <strong>Clean Architecture</strong> (Domain, Repository, Service, Delivery) with manual Dependency Injection.</li>
+                                    <li>High-performance data layer utilizing <strong>PostgreSQL</strong> via GORM and <strong>Redis 7</strong> for caching, fully containerized via <strong>Docker Compose</strong>.</li>
+                                    <li>Modern SPA frontend powered by <strong>SvelteKit</strong> (Svelte 5, TypeScript 6, Vite 8) with file-system routing and state management via Svelte stores.</li>
+                                    <li>Enterprise-grade features including <strong>Graceful Shutdown</strong>, robust JWT authentication, and automated <strong>Swagger/OpenAPI</strong> documentation.</li>
                                 </ul>
                             </div>
                             
                             <div class="highlight-group">
-                                <h4>Problem Solving</h4>
+                                <h4>Key Features</h4>
                                 <ul>
-                                    <li>Proactive identification and resolution of BOLA (Broken Object Level Authorization) vulnerabilities, preventing sensitive data leaks.</li>
-                                    <li>Development of a real-time schedule conflict validation algorithm to prevent data anomalies in course registration.</li>
-                                    <li>Massive refactoring (Clean Architecture) on legacy code, separating business logic into the Services layer to make the code 100% more maintainable.</li>
+                                    <li>Comprehensive multi-role RBAC (Admin, Lecturer, Student) for managing Study Programs, Courses, and Curriculum assignments.</li>
+                                    <li>Advanced scheduling system with strict <strong>conflict validation algorithms</strong> for class creation and student course enrollment (KRS).</li>
+                                    <li>Interactive attendance tracking allowing bulk updates by lecturers and self-submission via unique codes by students.</li>
+                                    <li>Custom <strong>Performance Logger</strong> middleware providing real-time API latency observability (FAST/MODERATE/SLOW) and standardized JSON responses.</li>
                                 </ul>
                             </div>
                         </div>
 
                         <div class="project-footer">
                             <div class="repo-info">
-                                <span> <strong>Repository Highlights:</strong> Clean Architecture (controllers, services, repositories), Swagger API Documentation, ERD and Docker setup in README.</span>
+                                <span><strong>Project Structure:</strong> Backend structured by business domains in <code>internal/modules/</code> with a shared layer for database, cache, and custom errors.</span>
                             </div>
-                            <a href="https://github.com/MuhammadKrisna18/LearnGO" target="_blank" rel="noopener noreferrer" class="btn-github" aria-label="View SIAKAD on GitHub">
-                                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-                                View Code
-                            </a>
+                            <div class="buttons-group">
+                                <a href="#" class="btn-view-case-study" data-project-id="siakad-pro">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                                    View Case Study
+                                </a>
+                                <a href="https://github.com/MuhammadKrisna18/LearnGO" target="_blank" rel="noopener noreferrer" class="btn-github" aria-label="View SIAKAD Pro on GitHub">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                                    View Code
+                                </a>
+                            </div>
                         </div>
                     </article>
                     <article class="project-card animate-on-scroll">
@@ -357,43 +366,51 @@
                             <div class="repo-info">
                                 <span><strong>Project Structure:</strong> Clear separation between <code>app/</code> (FastAPI Backend) and <code>fastapi-frontend/</code> (Next.js). Easy to run locally with Uvicorn and NPM.</span>
                             </div>
-                            <a href="https://github.com/MuhammadKrisna18/K-Social_DDDConcept" target="_blank" rel="noopener noreferrer" class="btn-github" aria-label="View K-Social on GitHub">
-                                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-                                View Code
-                            </a>
+                            <div class="buttons-group">
+                                <a href="#" class="btn-view-case-study" data-project-id="k-social">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                                    View Case Study
+                                </a>
+                                <a href="https://github.com/MuhammadKrisna18/K-Social_DDDConcept" target="_blank" rel="noopener noreferrer" class="btn-github" aria-label="View K-Social on GitHub">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                                    View Code
+                                </a>
+                            </div>
                         </div>
                     </article>
                     <article class="project-card animate-on-scroll">
                         <div class="project-header">
                             <span class="project-type">AI-powered Assistant</span>
                             <span class="project-status">Private Repository</span>
-                            <h3>SciGenius Chat</h3>
+                            <h3>CandipiroAI</h3>
                         </div>
                         
                         <div class="tech-stack">
-                            <span class="tech-badge">Next.js</span>
-                            <span class="tech-badge">Genkit</span>
+                            <span class="tech-badge">Next.js 15</span>
+                            <span class="tech-badge">React 19</span>
                             <span class="tech-badge">Tailwind CSS</span>
-                            <span class="tech-badge">shadcn/ui</span>
+                            <span class="tech-badge">Genkit & OpenAI</span>
                             <span class="tech-badge">Firebase</span>
                         </div>
 
                         <div class="project-highlights">
                             <div class="highlight-group">
-                                <h4>Features & Capabilities</h4>
+                                <h4>Architecture & Technology</h4>
                                 <ul>
-                                    <li><strong>AI Chat Interface:</strong> Interactive chat UI built with modern React components and shadcn/ui.</li>
-                                    <li><strong>Physics Focus:</strong> Specifically tailored for answering questions related to physics and friction.</li>
-                                    <li><strong>Multilingual Support:</strong> Seamlessly handles queries in both English and Indonesian.</li>
+                                    <li>SPA architecture built with <strong>Next.js 15</strong> (App Router) and <strong>React 19</strong>, styled with <strong>Tailwind CSS 3</strong> & <strong>Shadcn UI</strong>.</li>
+                                    <li>Dual AI Engine: Integration of <strong>OpenAI API</strong> (gpt-4o-mini) and <strong>Google Genkit</strong> (gemini-2.5-flash) with structured Zod schemas.</li>
+                                    <li>Hybrid persistence: <strong>Firebase Firestore</strong> (real-time) for authenticated users, and React local state for temporary Guest Mode.</li>
+                                    <li>Advanced content rendering using Markdown, VS Code themed syntax highlighting, and KaTeX for LaTeX mathematical formulas.</li>
                                 </ul>
                             </div>
                             
                             <div class="highlight-group">
-                                <h4>System and Architecture</h4>
+                                <h4>Key Features</h4>
                                 <ul>
-                                    <li><strong>Powered by Genkit & Gemini:</strong> Utilizes the Google Genkit framework for robust AI integration.</li>
-                                    <li><strong>Session Management:</strong> Efficiently keeps track of conversation histories for context-aware responses.</li>
-                                    <li><strong>Modern Frontend:</strong> Responsive and accessible design powered by Tailwind CSS.</li>
+                                    <li>Bilingual AI assistant with automatic language detection and topic classification, displayed via visual badges.</li>
+                                    <li>Advanced session management (Pin chats, categorized history) and <em>real-time</em> cross-device synchronization via Firestore.</li>
+                                    <li>Rich AI responses featuring code blocks with copy buttons, and an auto-fix mechanism for common LaTeX syntax errors.</li>
+                                    <li>Seamless authentication via modal dialogs, a fully private Guest Mode, and smart <em>exponential backoff</em> retries for API reliability.</li>
                                 </ul>
                             </div>
                         </div>
@@ -402,10 +419,69 @@
                             <div class="repo-info">
                                 <span><strong>Project Structure:</strong> Built with Next.js and Genkit. Includes Genkit developer UI support.</span>
                             </div>
-                            <a href="https://github.com/MuhammadKrisna18/scigenius" target="_blank" rel="noopener noreferrer" class="btn-github" aria-label="View SciGenius Chat on GitHub">
-                                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-                                View Code
-                            </a>
+                            <div class="buttons-group">
+                                <a href="#" class="btn-view-case-study" data-project-id="candipiroai">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                                    View Case Study
+                                </a>
+                                <a href="https://github.com/MuhammadKrisna18/scigenius" target="_blank" rel="noopener noreferrer" class="btn-github" aria-label="View SciGenius Chat on GitHub">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                                    View Code
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card animate-on-scroll">
+                        <div class="project-header">
+                            <span class="project-type">Desktop Application</span>
+                            <span class="project-status">Private Repository</span>
+                            <h3>HeverPy</h3>
+                        </div>
+                        
+                        <div class="tech-stack">
+                            <span class="tech-badge">Tauri v2</span>
+                            <span class="tech-badge">Rust</span>
+                            <span class="tech-badge">React 19</span>
+                            <span class="tech-badge">TypeScript</span>
+                            <span class="tech-badge">Vite</span>
+                        </div>
+
+                        <div class="project-highlights">
+                            <div class="highlight-group">
+                                <h4>Architecture & Technology</h4>
+                                <ul>
+                                    <li>Hybrid <em>split-process</em> desktop architecture built with <strong>Tauri v2</strong>, featuring a native <strong>Rust</strong> backend and a <strong>React 19</strong> (TypeScript) frontend.</li>
+                                    <li>Robust backend core managing OS-level operations, filesystem I/O, and process lifecycles via Tauri Commands and real-time Events.</li>
+                                    <li>Frontend bundled with <strong>Vite 7</strong> and styled entirely with vanilla CSS custom properties, achieving a highly optimized dual-build pipeline for native executables.</li>
+                                    <li>Thread-safe managed state in Rust via <code>Mutex&lt;Option&lt;Child&gt;&gt;</code> to guarantee clean process tree termination without zombie processes.</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="highlight-group">
+                                <h4>Key Features</h4>
+                                <ul>
+                                    <li><strong>Multi-Process Orchestration:</strong> Auto-discovers entry points to concurrently run FastAPI (Uvicorn) and frontend dev servers with real-time log streaming.</li>
+                                    <li><strong>Smart Scaffolding & Setup:</strong> Automatically provisions virtual environments (via pip/uv) and scaffolds frontends across 4 frameworks (React, Next.js, Vue, Svelte) and 4 package managers.</li>
+                                    <li><strong>Interactive .env Manager:</strong> Dual-mode environment variable editor featuring automatic censorship for secrets and boilerplate template generation.</li>
+                                    <li><strong>Studio Log Terminal & Validation:</strong> Categorized, searchable real-time logs with a Smart Lock Guard that dynamically disables UI components to prevent process conflicts.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="project-footer">
+                            <div class="repo-info">
+                                <span><strong>Project Structure:</strong> Modular Rust backend (project, server, setup, env_manager) integrated seamlessly with a React frontend via Tauri.</span>
+                            </div>
+                            <div class="buttons-group">
+                                <a href="#" class="btn-view-case-study" data-project-id="heverpy">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                                    View Case Study
+                                </a>
+                                <a href="https://github.com/MuhammadKrisna18/HeverPy" target="_blank" rel="noopener noreferrer" class="btn-github" aria-label="View HeverPy on GitHub">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                                    View Code
+                                </a>
+                            </div>
                         </div>
                     </article>
                 </div>
