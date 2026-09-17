@@ -87,12 +87,12 @@ export function initContactForm() {
             const submitBtn = contactForm.querySelector('button[type="submit"]');
 
             if (!name || !email || !message) {
-                alert('Por favor, rellene todos los campos.');
+                alert('Mohon isi semua bidang.');
                 return;
             }
 
             const originalBtnText = submitBtn.textContent;
-            submitBtn.textContent = 'Enviando...';
+            submitBtn.textContent = 'Mengirim...';
             submitBtn.disabled = true;
 
             try {
@@ -114,14 +114,14 @@ export function initContactForm() {
                 const result = await response.json();
                 
                 if (response.status === 200) {
-                    alert('¡Éxito! Tu mensaje ha sido enviado.');
+                    alert('Sukses! Pesan Anda telah terkirim.');
                     contactForm.reset();
                 } else {
-                    alert('Error al enviar el mensaje. Por favor, inténtalo de nuevo.');
+                    alert('Gagal mengirim pesan. Silakan coba lagi.');
                     console.error(result);
                 }
             } catch (error) {
-                alert('Error al enviar el mensaje. Por favor, revisa tu conexión a internet.');
+                alert('Gagal mengirim pesan. Harap periksa koneksi internet Anda.');
                 console.error(error);
             } finally {
                 submitBtn.textContent = originalBtnText;
