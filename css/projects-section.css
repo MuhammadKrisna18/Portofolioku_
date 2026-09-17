@@ -196,3 +196,194 @@
         grid-template-columns: 1fr 1fr;
     }
 }
+
+/* ========== PROJECT IMAGE / SCREENSHOT ========== */
+.project-image {
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    background: var(--bg-secondary);
+    position: relative;
+}
+
+.project-image.aspect-16-9 {
+    aspect-ratio: 16 / 9;
+}
+
+.project-image.aspect-9-16 {
+    aspect-ratio: 9 / 16;
+    max-width: 350px;
+    margin: 0 auto;
+}
+
+/* Browser-style top bar for screenshot feel */
+.project-image-bar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 14px;
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.project-image-bar span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.project-image-bar span:nth-child(1) { background: #ef4444; }
+.project-image-bar span:nth-child(2) { background: #f59e0b; }
+.project-image-bar span:nth-child(3) { background: #22c55e; }
+
+.project-image-bar .bar-title {
+    width: auto;
+    height: auto;
+    border-radius: 0;
+    background: none;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    margin-left: 8px;
+    font-weight: 500;
+}
+
+/* Image Slider */
+.slider-container {
+    position: relative;
+    width: 100%;
+    height: calc(100% - 33px);
+    overflow: hidden;
+    background: var(--bg-secondary);
+}
+
+.slider-track {
+    display: flex;
+    height: 100%;
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.slider-slide {
+    min-width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slider-slide img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.slider-slide:hover img {
+    transform: scale(1.03);
+}
+
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.8);
+    color: var(--text-primary);
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.slider-btn svg {
+    width: 20px;
+    height: 20px;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+}
+
+.slider-container:hover .slider-btn {
+    opacity: 1;
+}
+
+.slider-btn:hover {
+    background: var(--primary-blue);
+    color: white;
+}
+
+.slider-btn.prev {
+    left: 10px;
+}
+
+.slider-btn.next {
+    right: 10px;
+}
+
+/* Dots Indicator */
+.slider-dots {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    z-index: 10;
+}
+
+.slider-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: background 0.3s ease;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.slider-dot.active {
+    background: var(--primary-blue);
+    transform: scale(1.2);
+}
+
+/* Placeholder state — shows when no image is set yet */
+.project-image-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 2rem;
+    color: var(--text-secondary);
+    gap: 0.8rem;
+    width: 100%;
+    height: 100%;
+}
+
+.project-image-placeholder svg {
+    opacity: 0.3;
+}
+
+.project-image-placeholder p {
+    font-size: 0.85rem;
+    opacity: 0.5;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .slider-btn {
+        opacity: 1; /* Always show arrows on mobile */
+        width: 32px;
+        height: 32px;
+    }
+}
