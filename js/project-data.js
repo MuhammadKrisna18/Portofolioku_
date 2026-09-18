@@ -157,7 +157,14 @@ export const projectsData = {
         shortDescription: 'SahabatMuslim adalah aplikasi pendamping ibadah harian untuk umat Muslim. Tersedia jadwal sholat otomatis, Al-Qur&quot;an digital dengan audio murottal, kompas kiblat, kumpulan doa, dan panduan sholat — semua dalam satu genggaman.',
         badges: ['Flutter', 'Dart', 'Provider', 'GetIt', 'Just Audio', 'Firebase'],
         aspectRatio: '9-16',
-        images: [],
+        images: [
+            'Section Project/SahabatMuslim/1.jpg',
+            'Section Project/SahabatMuslim/2.jpg',
+            'Section Project/SahabatMuslim/3.jpg',
+            'Section Project/SahabatMuslim/4.jpg',
+            'Section Project/SahabatMuslim/5.jpg',
+            'Section Project/SahabatMuslim/6.jpg'
+        ],
         githubUrl: 'https://github.com/MuhammadKrisna18',
         repoInfo: '<strong>Struktur Proyek:</strong> Setiap fitur (adzan, quran, kiblat, doa, sholat) dikelola secara mandiri dengan arsitektur yang bersih dan terpisah satu sama lain.',
         architectureHighlights: '<ul><li><strong>Lintas Platform:</strong> Dibangun dengan Flutter sehingga bisa berjalan di Android, iOS, Web, hingga Desktop (Windows, macOS, Linux) dari satu kode sumber yang sama.</li><li><strong>Kode Rapi & Terstruktur:</strong> Menerapkan Clean Architecture yang memisahkan antara tampilan, logika, dan penyimpanan data agar aplikasi mudah dikembangkan dan dipelihara.</li><li><strong>Desain Modern:</strong> Menggunakan Material Design 3 dengan dukungan tema gelap (dark mode), efek glassmorphism, dan animasi halus di setiap transisi layar.</li><li><strong>Bekerja Tanpa Internet:</strong> Data doa dan panduan sholat disimpan secara lokal, dan audio murottal bisa diunduh untuk didengarkan secara offline kapan saja.</li></ul>',
