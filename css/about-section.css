@@ -81,6 +81,33 @@
     margin-bottom: 0.5rem;
 }
 
+.timeline-title-link {
+    color: var(--text-primary);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: color var(--transition-speed) ease;
+}
+
+.timeline-title-link:hover {
+    color: var(--primary-blue);
+}
+
+.external-link-icon {
+    width: 14px;
+    height: 14px;
+    opacity: 0;
+    transform: translateY(2px) translateX(-5px);
+    transition: all var(--transition-speed) ease;
+    color: var(--primary-blue);
+}
+
+.timeline-title-link:hover .external-link-icon {
+    opacity: 1;
+    transform: translateY(0) translateX(0);
+}
+
 .timeline-period {
     color: var(--text-secondary);
     font-size: 0.9rem;
