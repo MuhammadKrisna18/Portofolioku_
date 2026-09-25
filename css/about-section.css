@@ -1,6 +1,7 @@
 /* ========== ABOUT SECTION ========== */
 
-.about {
+.about,
+.education {
     background: var(--bg-secondary);
 }
 

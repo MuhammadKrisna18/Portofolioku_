@@ -49,8 +49,13 @@
 }
 
 .hero-text p {
-    font-size: 1.2rem;
+    font-size: 1.1rem;
+    line-height: 1.75;
     color: var(--text-secondary);
+    margin-bottom: 1rem;
+}
+
+.hero-text p:last-of-type {
     margin-bottom: 2rem;
 }
 
