@@ -47,12 +47,12 @@ export const projectsData = {
         badges: ['SvelteKit', 'Svelte 5', 'TypeScript', 'PostgreSQL', 'Drizzle ORM', 'TailwindCSS 4'],
         aspectRatio: '16-9',
         images: [
-            'Section Project/Kscocial/Screenshot 2026-09-17 001257.png',
-            'Section Project/Kscocial/Screenshot 2026-09-17 001312.png',
-            'Section Project/Kscocial/Screenshot 2026-09-17 001321.png',
-            'Section Project/Kscocial/Screenshot 2026-09-17 001328.png',
-            'Section Project/Kscocial/Screenshot 2026-09-17 001338.png',
-            'Section Project/Kscocial/Screenshot 2026-09-17 001349.png'
+            '/Section Project/Kscocial/Screenshot 2026-09-17 001257.png',
+            '/Section Project/Kscocial/Screenshot 2026-09-17 001312.png',
+            '/Section Project/Kscocial/Screenshot 2026-09-17 001321.png',
+            '/Section Project/Kscocial/Screenshot 2026-09-17 001328.png',
+            '/Section Project/Kscocial/Screenshot 2026-09-17 001338.png',
+            '/Section Project/Kscocial/Screenshot 2026-09-17 001349.png'
         ],
         liveUrl: 'https://ksocial-phi.vercel.app/login',
         githubUrl: 'https://github.com/MuhammadKrisna18/ksocial2.0',
@@ -91,8 +91,8 @@ export const projectsData = {
         badges: ['Next.js 15', 'React 19', 'Tailwind CSS', 'Genkit & OpenAI', 'Firebase'],
         aspectRatio: '16-9',
         images: [
-            'Section Project/candipuroai/1.png',
-            'Section Project/candipuroai/2.png'
+            '/Section Project/candipuroai/1.png',
+            '/Section Project/candipuroai/2.png'
         ],
         liveUrl: 'https://candipuroai.vercel.app/',
         githubUrl: 'https://github.com/MuhammadKrisna18/candipiroai',
@@ -165,12 +165,12 @@ export const projectsData = {
         badges: ['Flutter', 'Dart', 'Provider', 'GetIt', 'Just Audio', 'Firebase'],
         aspectRatio: '9-16',
         images: [
-            'Section Project/SahabatMuslim/1.jpg',
-            'Section Project/SahabatMuslim/2.jpg',
-            'Section Project/SahabatMuslim/3.jpg',
-            'Section Project/SahabatMuslim/4.jpg',
-            'Section Project/SahabatMuslim/5.jpg',
-            'Section Project/SahabatMuslim/6.jpg'
+            '/Section Project/sahabatmuslim/1.jpg',
+            '/Section Project/sahabatmuslim/2.jpg',
+            '/Section Project/sahabatmuslim/3.jpg',
+            '/Section Project/sahabatmuslim/4.jpg',
+            '/Section Project/sahabatmuslim/5.jpg',
+            '/Section Project/sahabatmuslim/6.jpg'
         ],
         githubUrl: 'https://github.com/MuhammadKrisna18/sahabatmuslim',
         repoInfo: '<strong>Struktur Proyek:</strong> Setiap fitur (adzan, quran, kiblat, doa, sholat) dikelola secara mandiri dengan arsitektur yang bersih dan terpisah satu sama lain.',

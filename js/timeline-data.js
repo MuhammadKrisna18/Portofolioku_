@@ -8,7 +8,7 @@ export const timelineData = [
         },
         description: "Teknik Informatika",
         image: {
-            src: "its-campus.webp",
+            src: "/its-campus.webp",
             alt: "Pemandangan kampus Institut Teknologi Sepuluh Nopember"
         }
     },
@@ -21,7 +21,7 @@ export const timelineData = [
         },
         description: "Ilmu Ilmu Keagamaan(Agama Islam)",
         image: {
-            src: "man2-campus.webp",
+            src: "/man2-campus.webp",
             alt: "Pemandangan kampus MAN 2 Kota Probolinggo"
         }
     }

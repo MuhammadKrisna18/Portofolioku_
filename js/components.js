@@ -69,7 +69,7 @@ export function initTooltips() {
     `;
     document.head.appendChild(style);
 
-    ['its-campus.webp', 'man2-campus.webp'].forEach(src => {
+    ['/its-campus.webp', '/man2-campus.webp'].forEach(src => {
         const img = new Image();
         img.src = src;
     });
