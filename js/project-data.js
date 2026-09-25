@@ -2,12 +2,12 @@ export const projectsData = {
     'siakad-pro': {
         title: 'SIAKAD Pro',
         type: 'Fullstack Application',
-        status: 'Repositori Privat',
+        status: 'Repositori Publik',
         shortDescription: 'SIAKAD Pro adalah sistem cerdas untuk membantu kampus mengurus semua kegiatan akademik. Aplikasi ini menghubungkan admin, dosen, dan mahasiswa dalam satu tempat untuk mengatur jadwal, KRS, hingga absensi dengan mudah.',
         badges: ['Go 1.26', 'Fiber v2', 'SvelteKit', 'PostgreSQL', 'Redis 7', 'Docker'],
         aspectRatio: '16-9',
         images: [],
-        githubUrl: 'https://github.com/MuhammadKrisna18/LearnGO',
+        githubUrl: 'https://github.com/MuhammadKrisna18/MiniClassroom',
         repoInfo: '<strong>Struktur Proyek:</strong> Kode program ditata dengan sangat rapi dan dipisah berdasarkan fiturnya agar mudah dikembangkan di masa depan.',
         architectureHighlights: '<ul><li><strong>Teknologi Cepat & Handal:</strong> Dibangun menggunakan bahasa pemrograman Go (Golang) agar aplikasi tidak lemot meski diakses ribuan mahasiswa secara bersamaan.</li><li><strong>Penyimpanan Aman:</strong> Menggunakan database PostgreSQL yang tangguh dan memori sementara (Redis) agar pemuatan data jauh lebih cepat.</li><li><strong>Tampilan Modern:</strong> Antarmuka aplikasi dibuat menggunakan SvelteKit, memastikan navigasi antar halaman terasa sangat mulus layaknya menggunakan aplikasi di HP.</li><li><strong>Keamanan Ketat:</strong> Dilengkapi dengan sistem login yang aman dan dokumentasi sistem yang tertata rapi.</li></ul>',
         featureHighlights: '<ul><li><strong>Hak Akses Berbeda:</strong> Tampilan dan menu yang disesuaikan khusus untuk Admin, Dosen, dan Mahasiswa agar fokus pada tugas mereka masing-masing.</li><li><strong>Jadwal Anti-Bentrok:</strong> Sistem pintar yang otomatis mendeteksi dan mencegah jadwal kelas atau ruangan yang saling bertabrakan saat penyusunan jadwal kelas.</li><li><strong>Absensi Mudah:</strong> Dosen bisa mengabsen secara massal, atau mahasiswa bisa absen mandiri menggunakan kode unik langsung dari perangkat mereka.</li><li><strong>Pemantauan Otomatis:</strong> Sistem yang otomatis mencatat dan melaporkan jika ada bagian aplikasi yang memuat terlalu lambat.</li></ul>',
@@ -42,7 +42,7 @@ export const projectsData = {
     'k-social': {
         title: 'K-Social 1.2',
         type: 'Aplikasi Fullstack',
-        status: 'Repositori Privat',
+        status: 'Repositori Publik',
         shortDescription: 'K-Social 1.2 adalah aplikasi media sosial kekinian layaknya Twitter atau Facebook. Pengguna bisa membuat postingan, saling berkomentar, hingga mengobrol secara langsung (chatting) secara real-time.',
         badges: ['SvelteKit', 'Svelte 5', 'TypeScript', 'PostgreSQL', 'Drizzle ORM', 'TailwindCSS 4'],
         aspectRatio: '16-9',
@@ -54,13 +54,15 @@ export const projectsData = {
             'Section Project/Kscocial/Screenshot 2026-09-17 001338.png',
             'Section Project/Kscocial/Screenshot 2026-09-17 001349.png'
         ],
-        githubUrl: 'https://github.com/MuhammadKrisna18/K-Social_DDDConcept',
+        liveUrl: 'https://ksocial-phi.vercel.app/login',
+        githubUrl: 'https://github.com/MuhammadKrisna18/ksocial2.0',
         repoInfo: '<strong>Struktur Proyek:</strong> Dibangun dengan struktur yang terpisah antara bagian depan (tampilan) dan belakang (server) agar perawatan aplikasi jauh lebih mudah.',
         architectureHighlights: '<ul><li><strong>Fondasi Kokoh:</strong> Dibangun dengan standar industri sehingga aplikasi bisa terus ditambah fitur baru tanpa membuat sistem menjadi berantakan.</li><li><strong>Teknologi Terkini:</strong> Menggunakan SvelteKit dan TailwindCSS untuk memberikan desain yang cantik, ringan, dan animasi yang mulus.</li><li><strong>Keamanan Data:</strong> Kata sandi pengguna diacak dengan sistem keamanan tingkat tinggi, dan akses privasi dibatasi secara ketat.</li><li><strong>Sistem Terstruktur:</strong> Cara aplikasi memproses data dibuat sangat efisien, sehingga tetap cepat meskipun banyak pengguna yang sedang online bersamaan.</li></ul>',
         featureHighlights: '<ul><li><strong>Beranda Interaktif:</strong> Pengguna bisa melihat postingan terbaru, memberikan &quot;like&quot;, membalas komentar panjang, dan menyimpan postingan favorit.</li><li><strong>Sistem Pertemanan:</strong> Mendukung fitur &quot;Follow&quot; seperti Instagram, lengkap dengan opsi menjadikan akun publik atau privat.</li><li><strong>Chat Real-time:</strong> Pengguna bisa saling mengirim pesan pribadi secara instan, berdampingan dengan sistem notifikasi saat ada interaksi baru.</li><li><strong>Profil Kustom:</strong> Pengguna bisa memotong (crop) dan mengedit foto profil langsung dari dalam aplikasi, serta mencari teman dengan fitur pencarian cerdas.</li></ul>',
         content: `
             <h3>Gambaran Umum</h3>
             <p>K-Social 1.2 adalah aplikasi media sosial fullstack yang dibangun menggunakan <strong>SvelteKit</strong> sebagai framework utama dengan <strong>Svelte 5</strong> untuk frontend dan <strong>TypeScript</strong> di seluruh stack. Database menggunakan <strong>PostgreSQL</strong> via <strong>Drizzle ORM</strong>.</p>
+            <p><strong>Akses Sistem:</strong> Sistem dapat diakses dan diuji coba secara langsung melalui tautan <a href="https://ksocial-phi.vercel.app/login" target="_blank" rel="noopener noreferrer" class="modal-inline-link">https://ksocial-phi.vercel.app/login</a>.</p>
             
             <h3>Arsitektur & Pendekatan</h3>
             <p>Proyek ini mengadopsi <strong>Clean Architecture</strong> yang dikombinasikan dengan <strong>Domain-Driven Design (DDD)</strong>, membagi kode ke dalam empat layer: <em>Domain</em>, <em>Application</em>, <em>Infrastructure</em>, dan <em>Presentation</em>. Backend mengimplementasikan struktur <em>Use Case</em> yang dikelola oleh Dependency Injection Container kustom, serta sistem <em>Domain Event Dispatcher</em> pub-sub untuk notifikasi asinkron.</p>
@@ -81,21 +83,26 @@ export const projectsData = {
             </ul>
         `
     },
-    'candipiroai': {
-        title: 'CandipiroAI',
+    'candipuroai': {
+        title: 'CandipuroAI',
         type: 'Asisten Berbasis AI',
-        status: 'Repositori Privat',
-        shortDescription: 'CandipiroAI adalah asisten pintar berbasis kecerdasan buatan (seperti ChatGPT) yang bisa memahami berbagai bahasa. Aplikasi ini dirancang agar sangat responsif, cerdas, dan menyimpan riwayat obrolan Anda dengan aman.',
+        status: 'Repositori Publik',
+        shortDescription: 'CandipuroAI adalah asisten pintar berbasis kecerdasan buatan (seperti ChatGPT) yang bisa memahami berbagai bahasa. Aplikasi ini dirancang agar sangat responsif, cerdas, dan menyimpan riwayat obrolan Anda dengan aman.',
         badges: ['Next.js 15', 'React 19', 'Tailwind CSS', 'Genkit & OpenAI', 'Firebase'],
         aspectRatio: '16-9',
-        images: [],
-        githubUrl: 'https://github.com/MuhammadKrisna18/scigenius',
+        images: [
+            'Section Project/candipuroai/1.png',
+            'Section Project/candipuroai/2.png'
+        ],
+        liveUrl: 'https://candipuroai.vercel.app/',
+        githubUrl: 'https://github.com/MuhammadKrisna18/candipiroai',
         repoInfo: '<strong>Struktur Proyek:</strong> Dikembangkan menggunakan alat modern dari Google dan komunitas open-source untuk memastikan pengalaman interaksi AI yang mulus.',
         architectureHighlights: '<ul><li><strong>Dua Otak AI:</strong> Menggabungkan kepintaran teknologi OpenAI (pembuat ChatGPT) dan Google AI dalam satu aplikasi untuk memberikan jawaban terbaik dan paling akurat.</li><li><strong>Penyimpanan Cloud:</strong> Riwayat percakapan Anda disimpan secara otomatis di internet. Anda bisa lanjut mengobrol dari HP maupun laptop lain tanpa kehilangan data.</li><li><strong>Tampilan Super Cepat:</strong> Dibangun dengan teknologi Next.js terbaru, menjadikan website ini memuat halaman nyaris tanpa waktu &quot;loading&quot;.</li><li><strong>Membaca Kode & Rumus:</strong> Layar obrolan mampu menampilkan blok kode pemrograman dengan rapi (bisa disalin) dan juga merender rumus matematika yang rumit.</li></ul>',
         featureHighlights: '<ul><li><strong>Deteksi Otomatis:</strong> AI secara otomatis tahu apakah Anda sedang bertanya soal coding, matematika, atau sekadar mengobrol santai, lengkap dengan label topik yang muncul di layar.</li><li><strong>Manajemen Obrolan:</strong> Anda bisa menyematkan (pin) percakapan-percakapan penting agar posisinya selalu di atas dan mudah ditemukan.</li><li><strong>Bisa Coba Langsung:</strong> Tersedia &quot;Mode Tamu&quot; di mana Anda bisa langsung menjajal mengobrol dengan AI tanpa harus repot mendaftar akun.</li><li><strong>Sistem Anti-Gagal:</strong> Jika server AI sedang sibuk atau penuh, sistem akan otomatis mencoba memuat ulang secara diam-diam sehingga Anda tetap mendapat jawaban.</li></ul>',
         content: `
             <h3>Arsitektur Sistem</h3>
-            <p>CandipiroAI adalah Single Page Application (SPA) modern yang dibangun di atas <strong>Next.js 15 (App Router)</strong>. Sistem mengikuti pola client-server terpisah: rendering UI melalui React Client Components ("use client"), dan proxy AI eksternal melalui API Route di <code>/api/chat</code>. Aplikasi merender satu komponen utama <code>ChatInterface</code> sebagai pusat interaksi.</p>
+            <p>CandipuroAI adalah Single Page Application (SPA) modern yang dibangun di atas <strong>Next.js 15 (App Router)</strong>. Sistem mengikuti pola client-server terpisah: rendering UI melalui React Client Components ("use client"), dan proxy AI eksternal melalui API Route di <code>/api/chat</code>. Aplikasi merender satu komponen utama <code>ChatInterface</code> sebagai pusat interaksi.</p>
+            <p><strong>Akses Sistem:</strong> Sistem dapat diakses dan diuji coba secara langsung melalui tautan <a href="https://candipuroai.vercel.app/" target="_blank" rel="noopener noreferrer" class="modal-inline-link">https://candipuroai.vercel.app/</a>.</p>
             <p>Sistem memiliki mekanisme persistensi ganda: <strong>Firebase Firestore</strong> sinkronisasi <em>real-time</em> untuk user login, dan <em>React local state</em> murni untuk pengguna Guest Mode.</p>
 
             <h3>Tech Stack</h3>
@@ -117,12 +124,12 @@ export const projectsData = {
     'heverpy': {
         title: 'HeverPy',
         type: 'Aplikasi Desktop',
-        status: 'Repositori Privat',
+        status: 'Repositori Publik',
         shortDescription: 'HeverPy adalah aplikasi komputer (Desktop) yang bertindak seperti asisten pintar untuk programmer. Aplikasi ini bisa menyiapkan, menjalankan, dan memantau kode-kode pembuatan website secara otomatis cukup dengan satu klik.',
         badges: ['Tauri v2', 'Rust', 'React 19', 'TypeScript', 'Vite'],
         aspectRatio: '16-9',
         images: [],
-        githubUrl: 'https://github.com/MuhammadKrisna18/HeverPy',
+        githubUrl: 'https://github.com/MuhammadKrisna18/heverpy',
         repoInfo: '<strong>Struktur Proyek:</strong> Menggabungkan keandalan sistem komputer tingkat bawah dengan keindahan desain aplikasi modern dalam satu paket utuh.',
         architectureHighlights: '<ul><li><strong>Sangat Ringan & Cepat:</strong> Dibuat dengan teknologi pemrograman tingkat rendah (Rust) yang membuat aplikasi ini tidak memakan banyak RAM, tapi tampilannya tetap menggunakan teknologi web modern yang cantik.</li><li><strong>Pekerja Keras di Belakang Layar:</strong> Memiliki &quot;mesin&quot; kuat yang bisa mengakses sistem komputer Anda langsung, membaca file, dan mengatur program-program berat secara efisien.</li><li><strong>Tanpa Jeda:</strong> Semua laporan atau eror dari program yang sedang dijalankan akan langsung mengalir dan tampil di layar aplikasi tanpa ada penundaan.</li><li><strong>Anti Nyangkut:</strong> Dilengkapi sistem keamanan internal yang memastikan ketika aplikasi ditutup, tidak ada program "zombie" yang tertinggal berjalan diam-diam di komputer Anda.</li></ul>',
         featureHighlights: '<ul><li><strong>Sekali Klik Jalankan Semua:</strong> Mampu menyalakan program server dan program tampilan secara bersamaan tanpa perlu mengetik banyak perintah rumit di layar hitam (terminal).</li><li><strong>Pembuat Proyek Otomatis:</strong> Otomatis membuatkan kerangka dasar folder dan file untuk berbagai jenis teknologi web (seperti React atau Vue) agar programmer bisa langsung mulai bekerja.</li><li><strong>Brankas Rahasia:</strong> Memiliki editor khusus untuk menyimpan kata sandi atau kunci proyek dengan aman, yang otomatis akan menyamarkan teks sensitif tersebut di layar.</li><li><strong>Layar Pemantau Canggih:</strong> Menyediakan monitor khusus yang dikategorikan dengan rapi untuk melihat semua pesan aktivitas komputer, lengkap dengan fitur pencarian dan pengunci keamanan.</li></ul>',
@@ -153,7 +160,7 @@ export const projectsData = {
     'sahabatmuslim': {
         title: 'SahabatMuslim',
         type: 'Aplikasi Mobile',
-        status: 'Repositori Privat',
+        status: 'Repositori Publik',
         shortDescription: 'SahabatMuslim adalah aplikasi pendamping ibadah harian untuk umat Muslim. Tersedia jadwal sholat otomatis, Al-Qur&quot;an digital dengan audio murottal, kompas kiblat, kumpulan doa, dan panduan sholat — semua dalam satu genggaman.',
         badges: ['Flutter', 'Dart', 'Provider', 'GetIt', 'Just Audio', 'Firebase'],
         aspectRatio: '9-16',
@@ -165,7 +172,7 @@ export const projectsData = {
             'Section Project/SahabatMuslim/5.jpg',
             'Section Project/SahabatMuslim/6.jpg'
         ],
-        githubUrl: 'https://github.com/MuhammadKrisna18',
+        githubUrl: 'https://github.com/MuhammadKrisna18/sahabatmuslim',
         repoInfo: '<strong>Struktur Proyek:</strong> Setiap fitur (adzan, quran, kiblat, doa, sholat) dikelola secara mandiri dengan arsitektur yang bersih dan terpisah satu sama lain.',
         architectureHighlights: '<ul><li><strong>Lintas Platform:</strong> Dibangun dengan Flutter sehingga bisa berjalan di Android, iOS, Web, hingga Desktop (Windows, macOS, Linux) dari satu kode sumber yang sama.</li><li><strong>Kode Rapi & Terstruktur:</strong> Menerapkan Clean Architecture yang memisahkan antara tampilan, logika, dan penyimpanan data agar aplikasi mudah dikembangkan dan dipelihara.</li><li><strong>Desain Modern:</strong> Menggunakan Material Design 3 dengan dukungan tema gelap (dark mode), efek glassmorphism, dan animasi halus di setiap transisi layar.</li><li><strong>Bekerja Tanpa Internet:</strong> Data doa dan panduan sholat disimpan secara lokal, dan audio murottal bisa diunduh untuk didengarkan secara offline kapan saja.</li></ul>',
         featureHighlights: '<ul><li><strong>Jadwal Sholat & Alarm Adzan:</strong> Menampilkan waktu sholat akurat berdasarkan lokasi GPS Anda, dilengkapi hitung mundur ke waktu sholat berikutnya dan alarm adzan yang bisa dikustomisasi suaranya.</li><li><strong>Al-Qur&quot;an Digital:</strong> Menyediakan 114 surah lengkap dengan teks Arab, transliterasi latin, terjemahan Indonesia, dan audio murottal dari berbagai qari yang bisa diputar di latar belakang.</li><li><strong>Kompas Kiblat:</strong> Menunjukkan arah kiblat secara real-time menggunakan sensor kompas HP dan koordinat GPS Anda, ditampilkan dengan visualisasi kompas yang cantik.</li><li><strong>Doa & Panduan Sholat:</strong> Berisi kumpulan doa harian lengkap dan panduan tata cara sholat dari awal hingga akhir, bisa diakses kapan saja tanpa koneksi internet.</li></ul>',

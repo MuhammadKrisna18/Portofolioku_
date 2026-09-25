@@ -6,15 +6,17 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: rgba(0, 0, 0, 0.6);
+    background-color: rgba(15, 23, 42, 0.7);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
     z-index: 9999;
     display: flex;
     justify-content: center;
     align-items: center;
     opacity: 0;
     visibility: hidden;
-    transition: opacity 0.3s ease, visibility 0.3s ease;
-    padding: 1rem;
+    transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.3s ease;
+    padding: 1.5rem;
 }
 
 .project-modal-overlay.active {
@@ -25,15 +27,15 @@
 .project-modal-container {
     background-color: var(--bg-primary, #ffffff);
     width: 100%;
-    max-width: 800px;
+    max-width: 880px;
     max-height: 90vh;
-    border-radius: 1rem;
-    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25), 0 0 0 1px rgba(226, 232, 240, 0.5);
+    border-radius: 1.25rem;
+    box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.3), 0 0 0 1px var(--border-color, #e2e8f0);
     display: flex;
     flex-direction: column;
     position: relative;
-    transform: translateY(20px) scale(0.95);
-    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    transform: translateY(24px) scale(0.96);
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
     overflow: hidden;
 }
 
@@ -43,14 +45,14 @@
 
 .project-modal-close {
     position: absolute;
-    top: 1.5rem;
-    right: 1.5rem;
-    width: 2.5rem;
-    height: 2.5rem;
+    top: 1.25rem;
+    right: 1.25rem;
+    width: 2.4rem;
+    height: 2.4rem;
     border-radius: 50%;
-    background-color: var(--bg-light);
-    border: 1px solid var(--border-color);
-    color: var(--text-color);
+    background-color: var(--bg-secondary, #f8fafc);
+    border: 1px solid var(--border-color, #e2e8f0);
+    color: var(--text-secondary, #475569);
     font-size: 1.5rem;
     line-height: 1;
     cursor: pointer;
@@ -62,183 +64,311 @@
 }
 
 .project-modal-close:hover {
-    background-color: var(--danger-color, #ef4444);
-    color: white;
-    border-color: transparent;
+    background-color: #ef4444;
+    color: #ffffff;
+    border-color: #ef4444;
     transform: rotate(90deg);
 }
 
 .project-modal-header {
-    padding: 2rem 2.5rem 1.5rem;
-    border-bottom: 1px solid var(--border-color);
-    background: linear-gradient(to right, rgba(37, 99, 235, 0.05), transparent);
+    padding: 1.75rem 2.25rem 1.25rem;
+    border-bottom: 1px solid var(--border-color, #e2e8f0);
+    background: linear-gradient(to right, rgba(37, 99, 235, 0.04), transparent);
+    position: relative;
+}
+
+.modal-header-top {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.5rem;
+    padding-right: 2.5rem;
 }
 
 .project-modal-type {
     display: inline-block;
-    font-size: 0.875rem;
-    font-weight: 600;
-    color: var(--primary-color);
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--primary-blue, #2563eb);
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    margin-bottom: 0.5rem;
 }
 
 .project-modal-title {
-    font-size: 2rem;
-    font-weight: 700;
-    color: var(--heading-color);
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: var(--text-primary, #0f172a);
     margin: 0;
-    line-height: 1.2;
+    line-height: 1.25;
+}
+
+.modal-header-actions {
+    display: flex;
+    gap: 0.6rem;
+    align-items: center;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+}
+
+.modal-header-actions .modal-btn-action {
+    padding: 0.5rem 1rem;
+    font-size: 0.825rem;
 }
 
 .project-modal-body {
-    padding: 2rem 2.5rem;
+    padding: 2rem 2.25rem;
     overflow-y: auto;
-    color: var(--text-color);
-    font-size: 1rem;
-    line-height: 1.7;
+    color: var(--text-secondary, #475569);
+    font-size: 0.975rem;
+    line-height: 1.75;
 }
 
 /* Custom Scrollbar for Modal Body */
 .project-modal-body::-webkit-scrollbar {
-    width: 8px;
+    width: 7px;
 }
 .project-modal-body::-webkit-scrollbar-track {
     background: transparent;
 }
 .project-modal-body::-webkit-scrollbar-thumb {
-    background-color: var(--border-color);
+    background-color: var(--border-color, #e2e8f0);
     border-radius: 20px;
 }
 .project-modal-body::-webkit-scrollbar-thumb:hover {
-    background-color: var(--text-light);
+    background-color: #cbd5e1;
 }
 
-/* Styling content inside the modal */
-.project-modal-body h3 {
+/* Modal Content Sections */
+.modal-section {
+    margin-bottom: 2.25rem;
+}
+
+.modal-gallery-section {
+    margin-bottom: 2rem;
+}
+
+.modal-section-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--text-primary, #0f172a);
+    margin-bottom: 0.85rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.modal-section-title svg {
+    color: var(--primary-blue, #2563eb);
+    flex-shrink: 0;
+}
+
+.modal-short-desc {
+    background: var(--bg-secondary, #f8fafc);
+    border-left: 4px solid var(--primary-blue, #2563eb);
+    padding: 1.2rem 1.4rem;
+    border-radius: 0 10px 10px 0;
+    font-size: 1.025rem;
+    line-height: 1.75;
+    color: var(--text-primary, #0f172a);
+    margin: 0;
+}
+
+.modal-tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.modal-highlights-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.modal-highlights-grid .highlight-group {
+    background: var(--bg-secondary, #f8fafc);
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-radius: 12px;
+    padding: 1.4rem;
+}
+
+.modal-highlights-grid .highlight-group h4 {
+    font-size: 1.05rem;
+    color: var(--text-primary, #0f172a);
+    margin-bottom: 0.9rem;
+    font-weight: 700;
+}
+
+.modal-highlights-grid .highlight-group ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.modal-highlights-grid .highlight-group ul li {
+    position: relative;
+    padding-left: 1.4rem;
+    margin-bottom: 0.75rem;
+    color: var(--text-secondary, #475569);
+    line-height: 1.6;
+    font-size: 0.925rem;
+}
+
+.modal-highlights-grid .highlight-group ul li::before {
+    content: '▹';
+    position: absolute;
+    left: 0;
+    color: var(--primary-blue, #2563eb);
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+/* Modal Repo Info Box */
+.modal-repo-section .repo-info {
+    font-size: 0.9rem;
+    color: var(--text-secondary, #475569);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--bg-secondary, #f8fafc);
+    border: 1px solid var(--border-color, #e2e8f0);
+    padding: 0.9rem 1.25rem;
+    border-radius: 10px;
+}
+
+.modal-repo-section .repo-info strong {
+    color: var(--text-primary, #0f172a);
+}
+
+/* Modal Detailed Content */
+.modal-content-section h3 {
     font-size: 1.25rem;
     font-weight: 700;
-    color: var(--heading-color);
-    margin: 2rem 0 1rem;
+    color: var(--text-primary, #0f172a);
+    margin: 2rem 0 0.85rem;
     position: relative;
-    padding-bottom: 0.5rem;
+    padding-bottom: 0.45rem;
+    border-bottom: 1px solid var(--border-color, #e2e8f0);
 }
 
-.project-modal-body h3:first-child {
+.modal-content-section h3:first-child {
     margin-top: 0;
 }
 
-.project-modal-body h3::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 40px;
-    height: 3px;
-    background-color: var(--primary-color);
-    border-radius: 2px;
+.modal-content-section p {
+    margin-bottom: 1.2rem;
+    color: var(--text-secondary, #475569);
 }
 
-.project-modal-body p {
-    margin-bottom: 1.25rem;
-}
-
-.project-modal-body ul {
+.modal-content-section ul {
     margin-bottom: 1.5rem;
-    padding-left: 1.5rem;
+    padding-left: 1.4rem;
 }
 
-.project-modal-body li {
-    margin-bottom: 0.75rem;
+.modal-content-section li {
+    margin-bottom: 0.65rem;
     position: relative;
 }
 
-.project-modal-body li::marker {
-    color: var(--primary-color);
+.modal-content-section li::marker {
+    color: var(--primary-blue, #2563eb);
 }
 
-.project-modal-body strong {
-    color: var(--heading-color);
+.modal-content-section strong {
+    color: var(--text-primary, #0f172a);
     font-weight: 600;
 }
 
-.project-modal-body code {
+.modal-content-section code {
     font-family: 'Fira Code', 'Consolas', monospace;
-    background-color: var(--bg-light);
-    color: var(--primary-color);
-    padding: 0.2rem 0.4rem;
-    border-radius: 0.25rem;
+    background-color: var(--bg-secondary, #f8fafc);
+    color: var(--primary-blue, #2563eb);
+    padding: 0.2rem 0.45rem;
+    border-radius: 0.3rem;
     font-size: 0.875em;
-    border: 1px solid var(--border-color);
+    border: 1px solid var(--border-color, #e2e8f0);
 }
 
-/* Modal Button inside the card footer */
-.btn-view-case-study {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    padding: 0.75rem 1.5rem;
-    background-color: var(--bg-light);
-    color: var(--primary-color);
-    border: 1px solid var(--primary-color);
-    border-radius: 0.5rem;
-    font-size: 0.875rem;
+.modal-inline-link {
+    color: var(--primary-blue, #2563eb);
     font-weight: 600;
-    text-decoration: none;
-    transition: all 0.3s ease;
-    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    word-break: break-all;
+    transition: color 0.2s ease;
 }
 
-.btn-view-case-study:hover {
-    background-color: var(--primary-color);
-    color: white;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+.modal-inline-link:hover {
+    color: var(--primary-blue-hover, #1d4ed8);
 }
 
-.btn-view-case-study svg {
-    transition: transform 0.3s ease;
-}
-
-.btn-view-case-study:hover svg {
-    transform: translateX(4px);
-}
-
-/* Update repo-info area in index.html to allow flex alignment for multiple buttons */
-.project-footer .buttons-group {
+/* Modal Footer Actions */
+.modal-footer-actions {
     display: flex;
-    gap: 1rem;
+    gap: 0.75rem;
     align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border-color, #e2e8f0);
+    margin-top: 2rem;
 }
 
+.btn-modal-close-bottom {
+    background-color: var(--bg-secondary, #f8fafc);
+    border: 1px solid var(--border-color, #e2e8f0);
+    color: var(--text-primary, #0f172a);
+    padding: 0.65rem 1.25rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-modal-close-bottom:hover {
+    background-color: #e2e8f0;
+    color: var(--text-primary, #0f172a);
+}
+
+/* Responsive */
 @media (max-width: 768px) {
-    .project-modal-container {
-        max-height: 95vh;
-    }
-    
-    .project-modal-header {
-        padding: 1.5rem 1.5rem 1rem;
-    }
-    
-    .project-modal-body {
-        padding: 1.5rem;
-    }
-    
-    .project-modal-title {
-        font-size: 1.5rem;
+    .project-modal-overlay {
+        padding: 0.75rem;
     }
 
-    .project-footer {
+    .project-modal-container {
+        max-height: 94vh;
+        border-radius: 1rem;
+    }
+
+    .project-modal-header {
+        padding: 1.25rem 1.25rem 1rem;
+    }
+
+    .project-modal-title {
+        font-size: 1.45rem;
+    }
+
+    .project-modal-body {
+        padding: 1.25rem;
+    }
+
+    .modal-highlights-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-footer-actions {
         flex-direction: column;
         align-items: stretch;
-        gap: 1rem;
     }
-    
-    .project-footer .buttons-group {
+
+    .modal-footer-actions a,
+    .modal-footer-actions button {
         width: 100%;
-        display: grid;
-        grid-template-columns: 1fr 1fr;
+        text-align: center;
+        justify-content: center;
     }
 }
+

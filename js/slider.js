@@ -1,20 +1,28 @@
-export function initImageSliders() {
-    const sliders = document.querySelectorAll('.slider-container');
+export function initImageSliders(container = document) {
+    const sliders = container.querySelectorAll('.slider-container');
     
     sliders.forEach(slider => {
+        // If already initialized, don't re-add buttons and dots
+        if (slider.dataset.sliderInitialized === 'true') return;
+        
         const track = slider.querySelector('.slider-track');
+        if (!track) return;
         const slides = track.querySelectorAll('.slider-slide');
         
         // If 1 or 0 slides, no need for arrows or dots
         if (slides.length <= 1) return;
         
+        slider.dataset.sliderInitialized = 'true';
+        
         // Create navigation elements
         const prevBtn = document.createElement('button');
+        prevBtn.type = 'button';
         prevBtn.className = 'slider-btn prev';
         prevBtn.innerHTML = '<svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>';
         prevBtn.setAttribute('aria-label', 'Previous slide');
         
         const nextBtn = document.createElement('button');
+        nextBtn.type = 'button';
         nextBtn.className = 'slider-btn next';
         nextBtn.innerHTML = '<svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>';
         nextBtn.setAttribute('aria-label', 'Next slide');
@@ -32,7 +40,10 @@ export function initImageSliders() {
         slides.forEach((_, i) => {
             const dot = document.createElement('div');
             dot.className = `slider-dot ${i === 0 ? 'active' : ''}`;
-            dot.addEventListener('click', () => goToSlide(i));
+            dot.addEventListener('click', (e) => {
+                e.stopPropagation();
+                goToSlide(i);
+            });
             dotsContainer.appendChild(dot);
         });
         
@@ -50,14 +61,17 @@ export function initImageSliders() {
             updateSlider();
         }
         
-        prevBtn.addEventListener('click', () => {
+        prevBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
             currentIndex = (currentIndex > 0) ? currentIndex - 1 : slides.length - 1;
             updateSlider();
         });
         
-        nextBtn.addEventListener('click', () => {
+        nextBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
             currentIndex = (currentIndex < slides.length - 1) ? currentIndex + 1 : 0;
             updateSlider();
         });
     });
 }
+
